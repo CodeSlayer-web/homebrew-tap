@@ -1,6 +1,6 @@
 cask "pasty" do
-  version "1.1.2"
-  sha256 "1ce2662b1c7119027cde196b40777b027518a61c83acdb3d34c13d231b310ad9"
+  version "1.2.0"
+  sha256 "0eb89bcaf9f484d611089a15b73c2b43758d49026317f65bb548461effeda8db"
 
   url "https://github.com/CodeSlayer-web/homebrew-tap/releases/download/pasty-#{version}/PASTY-#{version}.dmg"
   name "PASTY"
