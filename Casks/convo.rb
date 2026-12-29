@@ -1,6 +1,6 @@
 cask "convo" do
-  version "1.1.0"
-  sha256 "15cbac8f44e11d1262f2f5a28e5bc919d8a3f7148c0bcb6a5397845ad337b9a4"
+  version "1.1.1"
+  sha256 "fcb26aaf4453607d28135506c132e151d5ea2a03398c9ab20e6eb1d8561b300d"
 
   url "https://github.com/CodeSlayer-web/homebrew-tap/releases/download/convo-#{version}/Convo_#{version}_aarch64.dmg"
   name "Convo"
